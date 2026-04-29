@@ -1,0 +1,6 @@
+[submodule "codex"]
+	path = codex
+	url = https://github.com/shuangwhywhy/toefl-app-codex
+[submodule "docs"]
+	path = docs
+	url = https://github.com/shuangwhywhy/toefl-app-docs
