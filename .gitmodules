@@ -4,3 +4,6 @@
 [submodule "docs"]
 	path = docs
 	url = https://github.com/shuangwhywhy/toefl-app-docs
+[submodule "gemini"]
+	path = gemini
+	url = https://github.com/shuangwhywhy/toefl-app-gemini
